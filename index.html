@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포트폴리오 - 김개발</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 네비게이션 바 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>개발자 포트폴리오</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home 섹션 -->
+    <section id="home" class="home">
+        <div class="home-bg-image">
+            <img src="bg-image.png" alt="배경">
+        </div>
+        <div class="container">
+            <div class="home-content">
+                <h1 class="home-title">안녕하세요!</h1>
+                <h2 class="home-subtitle">저는 웹 개발자 김개발입니다</h2>
+                <p class="home-description">
+                    사용자 경험을 고려한 웹 서비스 개발에 열정적입니다.
+                    <br>
+                    HTML, CSS, JavaScript를 기반으로 반응형이고 아름다운 웹사이트를 만듭니다.
+                </p>
+                <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects 섹션 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">프로젝트</h2>
+            <div class="projects-grid">
+                <!-- 프로젝트 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">전자상거래 웹사이트</h3>
+                        <p class="project-description">모던한 디자인의 온라인 쇼핑몰 플랫폼</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="https://example.com/ecommerce" target="_blank" class="project-link">프로젝트 보기 →</a>
+                </div>
+
+                <!-- 프로젝트 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">할일 관리 앱</h3>
+                        <p class="project-description">효율적인 작업 관리를 위한 투두 리스트</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Local Storage</span>
+                    </div>
+                    <a href="https://example.com/todo" target="_blank" class="project-link">프로젝트 보기 →</a>
+                </div>
+
+                <!-- 프로젝트 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">날씨 정보 앱</h3>
+                        <p class="project-description">실시간 날씨 정보를 제공하는 웹 애플리케이션</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">API</span>
+                        <span class="tag">Fetch</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                    <a href="https://example.com/weather" target="_blank" class="project-link">프로젝트 보기 →</a>
+                </div>
+
+                <!-- 프로젝트 4 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">블로그 플랫폼</h3>
+                        <p class="project-description">개발자를 위한 기술 블로그 플랫폼</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Express</span>
+                    </div>
+                    <a href="https://example.com/blog" target="_blank" class="project-link">프로젝트 보기 →</a>
+                </div>
+
+                <!-- 프로젝트 5 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">포트폴리오 웹사이트</h3>
+                        <p class="project-description">개발자 경력을 보여주는 포트폴리오 사이트</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="https://example.com/portfolio" target="_blank" class="project-link">프로젝트 보기 →</a>
+                </div>
+
+                <!-- 프로젝트 6 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">게임 플랫폼</h3>
+                        <p class="project-description">브라우저 기반의 미니 게임 플랫폼</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">Canvas</span>
+                        <span class="tag">Game Dev</span>
+                        <span class="tag">Animation</span>
+                    </div>
+                    <a href="https://example.com/games" target="_blank" class="project-link">프로젝트 보기 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">연락처</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>함께 일하고 싶으신가요?</h3>
+                    <p>아래 정보를 통해 저에게 연락주세요.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label">📧 이메일:</span>
+                            <a href="mailto:dev@example.com">dev@example.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">📱 전화:</span>
+                            <a href="tel:010-1234-5678">010-1234-5678</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">🔗 GitHub:</span>
+                            <a href="https://github.com" target="_blank">github.com/developer</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">💼 LinkedIn:</span>
+                            <a href="https://linkedin.com" target="_blank">linkedin.com/in/developer</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">이름</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">이메일</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">메시지</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">메시지 보내기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 김개발. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
